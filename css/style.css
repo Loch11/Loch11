@@ -513,3 +513,170 @@ body {
     min-width: 180px;
   }
 }
+
+/* ==========================================================================
+   Work Page: Dark Title Hero + White Gallery Body
+   ========================================================================== */
+.work-main {
+  --teal: #00e5cc;
+  --teal-ink: #008c7d; /* Deeper teal for crisp contrast on white */
+  padding-top: clamp(9.5rem, 14vw, 11.5rem);
+  padding-bottom: 0;
+  background-color: var(--bg-black);
+}
+
+.work-hero {
+  background-color: var(--bg-black);
+  color: var(--text-offwhite);
+  padding: 2rem 0 4.5rem;
+}
+
+.work-hero .eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 0.75rem;
+}
+
+.work-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.work-title .period {
+  color: var(--teal);
+}
+
+.work-intro {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  max-width: 58ch;
+  opacity: 0.82;
+}
+
+/* White Gallery Body */
+.work-gallery-body {
+  background-color: #ffffff;
+  color: var(--bg-black);
+  padding-top: 4.5rem;
+  padding-bottom: 6rem;
+}
+
+.work-gallery-body .samples-section,
+.work-gallery-body .case-studies-section {
+  padding: 2.5rem 0;
+}
+
+.work-gallery-body .section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+  padding-bottom: 0.9rem;
+  margin-bottom: 2.5rem;
+}
+
+.work-gallery-body .section-index {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--teal-ink);
+  letter-spacing: 0.08em;
+}
+
+.work-gallery-body .section-heading {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  color: var(--bg-black);
+  margin-bottom: 0;
+}
+
+.work-divider {
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  margin: 3.5rem 0 1.5rem;
+}
+
+/* Logo, Character & Illustration Grid */
+.samples-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.sample-card {
+  margin: 0;
+}
+
+.sample-placeholder {
+  aspect-ratio: 1 / 1;
+}
+
+.sample-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+}
+
+.sample-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--bg-black);
+}
+
+.sample-kind {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--teal-ink);
+  white-space: nowrap;
+}
+
+/* Placeholder Visual Styling on White */
+.work-gallery-body .placeholder-frame {
+  width: 100%;
+  background: #f6f7f6;
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  color: var(--bg-black);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  text-align: center;
+  padding: 1rem;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.work-gallery-body .sample-card:hover .placeholder-frame {
+  border-color: var(--teal-ink);
+  background: rgba(0, 229, 204, 0.08);
+}
+
+.placeholder-tag {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.placeholder-dims {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  opacity: 0.65;
+}
