@@ -437,10 +437,10 @@ body {
   color: var(--accent-teal, #00e5cc);
 }
 
-.subpage-main {
+.subpage-main, .work-main {
   min-height: calc(100vh - 220px);
-  padding-top: 8rem;
-  padding-bottom: 4rem;
+  padding-top: clamp(9.5rem, 14vw, 11.5rem);
+  padding-bottom: 5rem;
 }
 
 .nav-links a[aria-current="page"] {
