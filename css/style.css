@@ -628,6 +628,26 @@ body {
   aspect-ratio: 1 / 1;
 }
 
+.sample-media {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  overflow: hidden;
+  background-color: #f6f7f6;
+}
+
+.sample-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Use 'contain' instead if your logos have transparent backgrounds and you want extra padding */
+  transition: transform 0.3s ease;
+}
+
+.sample-card:hover .sample-media img {
+  transform: scale(1.03);
+}
+
+
 .sample-caption {
   display: flex;
   justify-content: space-between;
