@@ -216,6 +216,56 @@ body {
   background-color: var(--accent-teal-hover);
 }
 
+/* Cursor-tracked ripple on CTA buttons */
+.cta-wrapper {
+  position: relative;
+  overflow: visible;
+}
+
+.cta-button {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.cta-ripple {
+  position: absolute;
+  left: var(--ripple-x, 50%);
+  top: var(--ripple-y, 50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 247, 0.55) 0%,
+    rgba(0, 229, 204, 0.35) 45%,
+    rgba(0, 229, 204, 0) 75%
+  );
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2;
+  animation: cta-ripple-expand 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes cta-ripple-expand {
+  0% {
+    transform: translate(-50%, -50%) scale(0.2);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(9.5);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-ripple {
+    display: none;
+  }
+}
+
+
 .transition-serpent-wrapper {
   position: absolute;
   bottom: -2px;
